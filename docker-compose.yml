@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  hospital-automation:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - MAX_WORKERS=50
+    volumes:
+      - ./sessions:/app/sessions
+    deploy:
+      replicas: 3
+      resources:
+        limits:
+          memory: 2G
+        reservations:
+          memory: 1G

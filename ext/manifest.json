@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Hospital SPA Automation",
+    "version": "1.0",
+    "description": "Automates login and patient navigation in a hospital SPA",
+    "permissions": [
+        "scripting",
+        "tabs",
+        "activeTab",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://o2.openmrs.org/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+
+        "default_title": "Hospital Automation"
+    },
+    "content_scripts": [{
+        "matches": ["https://o2.openmrs.org/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+    }]
+}

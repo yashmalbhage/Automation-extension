@@ -1,0 +1,18 @@
+{
+    "name": "hospital-automation",
+    "version": "1.0.0",
+    "description": "Scalable hospital SPA automation with Playwright",
+    "main": "hospital-automation.js",
+    "scripts": {
+        "start": "node api-server.js",
+        "test": "node test-automation.js",
+        "install-deps": "npm install playwright express"
+    },
+    "dependencies": {
+        "playwright": "^1.40.0",
+        "express": "^4.18.2"
+    },
+    "keywords": ["automation", "hospital", "playwright", "headless"],
+    "author": "Yash",
+    "license": "MIT"
+}
